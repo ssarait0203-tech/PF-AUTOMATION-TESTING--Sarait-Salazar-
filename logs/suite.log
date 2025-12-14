@@ -1,0 +1,226 @@
+2025-12-10 21:46:00 INFO TalentoTech: Relizando la solitud GET a https://reqres.in/api/users 
+2025-12-10 21:46:01 INFO TalentoTech: Status code: 200
+2025-12-10 21:46:01 INFO TalentoTech: Validando el id dentro del usuario
+2025-12-10 21:46:02 INFO TalentoTech: --- CP4 API: Iniciando Encadenamiento (POST -> GET) ---
+2025-12-10 21:46:17 INFO TalentoTech: Relizando la solitud GET a https://reqres.in/api/users 
+2025-12-10 21:46:17 INFO TalentoTech: Status code: 200
+2025-12-10 21:46:17 INFO TalentoTech: Validando el id dentro del usuario
+2025-12-10 21:46:18 INFO TalentoTech: --- CP4 API: Iniciando Encadenamiento (POST -> GET) ---
+2025-12-10 21:49:48 INFO TalentoTech: Relizando la solitud GET a https://reqres.in/api/users 
+2025-12-10 21:49:49 INFO TalentoTech: Status code: 403
+2025-12-10 21:49:50 INFO TalentoTech: --- CP4 API: Iniciando Encadenamiento (POST -> GET) ---
+2025-12-10 21:53:14 INFO TalentoTech: Relizando la solitud GET a https://reqres.in/api/users 
+2025-12-10 21:53:15 INFO TalentoTech: Status code: 401
+2025-12-10 21:53:16 INFO TalentoTech: --- CP4 API: Iniciando Encadenamiento (POST -> GET) ---
+2025-12-10 22:00:53 INFO TalentoTech: Relizando la solitud GET a https://reqres.in/api/users 
+2025-12-10 22:00:54 INFO TalentoTech: Status code: 401
+2025-12-10 22:02:08 INFO TalentoTech: Completando con los datos de usuario
+2025-12-10 22:02:09 INFO TalentoTech: verficando redireccionamiento dentro de la pagina
+2025-12-10 22:02:09 INFO TalentoTech: test de login completado
+2025-12-10 22:02:14 INFO TalentoTech: Completando con los datos de usuario
+2025-12-10 22:02:16 INFO TalentoTech: Test de login fallido completado con exito
+2025-12-10 22:09:46 INFO TalentoTech: Relizando la solitud GET a https://reqres.in/api/users 
+2025-12-10 22:09:47 INFO TalentoTech: Status code: 403
+2025-12-10 22:10:39 INFO TalentoTech: Completando con los datos de usuario
+2025-12-10 22:10:40 INFO TalentoTech: verficando redireccionamiento dentro de la pagina
+2025-12-10 22:10:40 INFO TalentoTech: test de login completado
+2025-12-10 22:10:44 INFO TalentoTech: Completando con los datos de usuario
+2025-12-10 22:10:45 INFO TalentoTech: Test de login fallido completado con exito
+2025-12-10 22:11:28 INFO TalentoTech: Relizando la solitud GET a https://reqres.in/api/users 
+2025-12-10 22:11:28 INFO TalentoTech: Status code: 403
+2025-12-10 22:12:20 INFO TalentoTech: Completando con los datos de usuario
+2025-12-10 22:12:21 INFO TalentoTech: verficando redireccionamiento dentro de la pagina
+2025-12-10 22:12:21 INFO TalentoTech: test de login completado
+2025-12-10 22:12:25 INFO TalentoTech: Completando con los datos de usuario
+2025-12-10 22:12:27 INFO TalentoTech: Test de login fallido completado con exito
+2025-12-10 22:39:16 INFO TalentoTech: Relizando la solitud GET a https://jsonplaceholder.typicode.com/posts 
+2025-12-10 22:39:16 INFO TalentoTech: Status code: 200
+2025-12-10 22:39:16 INFO TalentoTech: Validando el id dentro del usuario
+2025-12-10 22:39:19 INFO TalentoTech: Paso 1: POST para crear recurso en: https://jsonplaceholder.typicode.com/posts
+2025-12-10 22:39:19 INFO TalentoTech: Recurso creado exitosamente. ID a verificar: 101
+2025-12-10 22:39:19 INFO TalentoTech: Paso 2: GET para verificar recurso en: https://jsonplaceholder.typicode.com/posts/101
+2025-12-10 22:40:18 INFO TalentoTech: Completando con los datos de usuario
+2025-12-10 22:40:19 INFO TalentoTech: verficando redireccionamiento dentro de la pagina
+2025-12-10 22:40:19 INFO TalentoTech: test de login completado
+2025-12-10 22:40:24 INFO TalentoTech: Completando con los datos de usuario
+2025-12-10 22:40:26 INFO TalentoTech: Test de login fallido completado con exito
+2025-12-12 10:23:46 INFO TalentoTech: Relizando la solitud GET a https://jsonplaceholder.typicode.com/posts 
+2025-12-12 10:23:47 INFO TalentoTech: Status code: 200
+2025-12-12 10:23:47 INFO TalentoTech: Validando el id dentro del usuario
+2025-12-12 10:23:48 INFO TalentoTech: Paso 1: POST para crear recurso en: https://jsonplaceholder.typicode.com/posts
+2025-12-12 10:23:48 INFO TalentoTech: Recurso creado exitosamente. ID a verificar: 101
+2025-12-12 10:23:48 INFO TalentoTech: Paso 2: GET para verificar recurso en: https://jsonplaceholder.typicode.com/posts/1
+2025-12-12 10:23:49 INFO TalentoTech: Encadenamiento completado: POST y GET validados exitosamente.
+2025-12-12 10:24:42 INFO TalentoTech: Iniciando el proceso de Checkout.
+2025-12-12 10:24:43 INFO TalentoTech: Llenando formulario de datos personales.
+2025-12-12 10:24:43 INFO TalentoTech: Finalizando la compra.
+2025-12-12 10:24:48 INFO TalentoTech: Completando con los datos de usuario
+2025-12-12 10:24:50 INFO TalentoTech: verficando redireccionamiento dentro de la pagina
+2025-12-12 10:24:50 INFO TalentoTech: test de login completado
+2025-12-12 10:24:54 INFO TalentoTech: Completando con los datos de usuario
+2025-12-12 10:24:56 INFO TalentoTech: Test de login fallido completado con exito
+2025-12-12 10:30:20 INFO TalentoTech: Relizando la solitud GET a https://jsonplaceholder.typicode.com/posts 
+2025-12-12 10:30:21 INFO TalentoTech: Status code: 200
+2025-12-12 10:30:21 INFO TalentoTech: Validando el id dentro del usuario
+2025-12-12 10:30:22 INFO TalentoTech: Paso 1: POST para crear recurso en: https://jsonplaceholder.typicode.com/posts
+2025-12-12 10:30:23 INFO TalentoTech: Recurso creado exitosamente. ID a verificar: 101
+2025-12-12 10:30:23 INFO TalentoTech: Paso 2: GET para verificar recurso en: https://jsonplaceholder.typicode.com/posts/1
+2025-12-12 10:30:24 INFO TalentoTech: Encadenamiento completado: POST y GET validados exitosamente.
+2025-12-12 10:31:22 INFO TalentoTech: Iniciando el proceso de Checkout.
+2025-12-12 10:31:22 INFO TalentoTech: Llenando formulario de datos personales.
+2025-12-12 10:31:23 INFO TalentoTech: Finalizando la compra.
+2025-12-12 10:31:30 INFO TalentoTech: Completando con los datos de usuario
+2025-12-12 10:31:32 INFO TalentoTech: verficando redireccionamiento dentro de la pagina
+2025-12-12 10:31:32 INFO TalentoTech: test de login completado
+2025-12-12 10:31:37 INFO TalentoTech: Completando con los datos de usuario
+2025-12-12 10:31:39 INFO TalentoTech: Test de login fallido completado con exito
+2025-12-12 20:04:06 INFO TalentoTech: Relizando la solitud GET a https://jsonplaceholder.typicode.com/posts 
+2025-12-12 20:04:07 INFO TalentoTech: Status code: 200
+2025-12-12 20:04:07 INFO TalentoTech: Validando el id dentro del usuario
+2025-12-12 20:04:10 INFO TalentoTech: Paso 1: POST para crear recurso en: https://jsonplaceholder.typicode.com/posts
+2025-12-12 20:04:12 INFO TalentoTech: Recurso creado exitosamente. ID a verificar: 101
+2025-12-12 20:04:12 INFO TalentoTech: Paso 2: GET para verificar recurso en: https://jsonplaceholder.typicode.com/posts/1
+2025-12-12 20:04:13 INFO TalentoTech: Encadenamiento completado: POST y GET validados exitosamente.
+2025-12-12 20:05:06 INFO TalentoTech: Iniciando el proceso de Checkout.
+2025-12-12 20:05:06 INFO TalentoTech: Llenando formulario de datos personales.
+2025-12-12 20:05:06 INFO TalentoTech: Finalizando la compra.
+2025-12-12 20:05:23 INFO TalentoTech: Completando con los datos de usuario
+2025-12-12 20:05:24 INFO TalentoTech: verficando redireccionamiento dentro de la pagina
+2025-12-12 20:05:24 INFO TalentoTech: test de login completado
+2025-12-12 20:05:29 INFO TalentoTech: Completando con los datos de usuario
+2025-12-12 20:05:31 INFO TalentoTech: Test de login fallido completado con exito
+2025-12-12 20:13:07 INFO TalentoTech: Relizando la solitud GET a https://jsonplaceholder.typicode.com/posts 
+2025-12-12 20:13:09 INFO TalentoTech: Status code: 200
+2025-12-12 20:13:09 INFO TalentoTech: Validando el id dentro del usuario
+2025-12-12 20:13:10 INFO TalentoTech: Paso 1: POST para crear recurso en: https://jsonplaceholder.typicode.com/posts
+2025-12-12 20:13:10 INFO TalentoTech: Recurso creado exitosamente. ID a verificar: 101
+2025-12-12 20:13:10 INFO TalentoTech: Paso 2: GET para verificar recurso en: https://jsonplaceholder.typicode.com/posts/1
+2025-12-12 20:13:11 INFO TalentoTech: Encadenamiento completado: POST y GET validados exitosamente.
+2025-12-12 20:14:07 INFO TalentoTech: Iniciando el proceso de Checkout.
+2025-12-12 20:14:08 INFO TalentoTech: Llenando formulario de datos personales.
+2025-12-12 20:14:08 INFO TalentoTech: Finalizando la compra.
+2025-12-12 20:14:26 INFO TalentoTech: Completando con los datos de usuario
+2025-12-12 20:14:27 INFO TalentoTech: verficando redireccionamiento dentro de la pagina
+2025-12-12 20:14:27 INFO TalentoTech: test de login completado
+2025-12-12 20:14:33 INFO TalentoTech: Completando con los datos de usuario
+2025-12-12 20:14:34 INFO TalentoTech: Test de login fallido completado con exito
+2025-12-12 20:17:36 INFO TalentoTech: Relizando la solitud GET a https://jsonplaceholder.typicode.com/posts 
+2025-12-12 20:17:36 INFO TalentoTech: Status code: 200
+2025-12-12 20:17:36 INFO TalentoTech: Validando el id dentro del usuario
+2025-12-12 20:17:44 INFO TalentoTech: Paso 1: POST para crear recurso en: https://jsonplaceholder.typicode.com/posts
+2025-12-12 20:17:44 INFO TalentoTech: Recurso creado exitosamente. ID a verificar: 101
+2025-12-12 20:17:44 INFO TalentoTech: Paso 2: GET para verificar recurso en: https://jsonplaceholder.typicode.com/posts/1
+2025-12-12 20:17:48 INFO TalentoTech: Encadenamiento completado: POST y GET validados exitosamente.
+2025-12-12 20:18:41 INFO TalentoTech: Iniciando el proceso de Checkout.
+2025-12-12 20:18:41 INFO TalentoTech: Llenando formulario de datos personales.
+2025-12-12 20:18:42 INFO TalentoTech: Finalizando la compra.
+2025-12-12 20:18:59 INFO TalentoTech: Completando con los datos de usuario
+2025-12-12 20:19:00 INFO TalentoTech: verficando redireccionamiento dentro de la pagina
+2025-12-12 20:19:00 INFO TalentoTech: test de login completado
+2025-12-12 20:19:05 INFO TalentoTech: Completando con los datos de usuario
+2025-12-12 20:19:07 INFO TalentoTech: Test de login fallido completado con exito
+2025-12-12 20:24:35 INFO TalentoTech: Relizando la solitud GET a https://jsonplaceholder.typicode.com/posts 
+2025-12-12 20:24:36 INFO TalentoTech: Status code: 200
+2025-12-12 20:24:36 INFO TalentoTech: Validando el id dentro del usuario
+2025-12-12 20:24:40 INFO TalentoTech: Paso 1: POST para crear recurso en: https://jsonplaceholder.typicode.com/posts
+2025-12-12 20:24:40 INFO TalentoTech: Recurso creado exitosamente. ID a verificar: 101
+2025-12-12 20:24:40 INFO TalentoTech: Paso 2: GET para verificar recurso en: https://jsonplaceholder.typicode.com/posts/1
+2025-12-12 20:24:40 INFO TalentoTech: Encadenamiento completado: POST y GET validados exitosamente.
+2025-12-12 20:25:34 INFO TalentoTech: Iniciando el proceso de Checkout.
+2025-12-12 20:25:34 INFO TalentoTech: Llenando formulario de datos personales.
+2025-12-12 20:25:35 INFO TalentoTech: Finalizando la compra.
+2025-12-12 20:25:53 INFO TalentoTech: Completando con los datos de usuario
+2025-12-12 20:25:54 INFO TalentoTech: verficando redireccionamiento dentro de la pagina
+2025-12-12 20:25:54 INFO TalentoTech: test de login completado
+2025-12-12 20:25:59 INFO TalentoTech: Completando con los datos de usuario
+2025-12-12 20:26:00 INFO TalentoTech: Test de login fallido completado con exito
+2025-12-12 20:35:41 INFO TalentoTech: Relizando la solitud GET a https://jsonplaceholder.typicode.com/posts 
+2025-12-12 20:36:03 INFO TalentoTech: Status code: 200
+2025-12-12 20:36:03 INFO TalentoTech: Validando el id dentro del usuario
+2025-12-12 20:36:05 INFO TalentoTech: Paso 1: POST para crear recurso en: https://jsonplaceholder.typicode.com/posts
+2025-12-12 20:36:05 INFO TalentoTech: Recurso creado exitosamente. ID a verificar: 101
+2025-12-12 20:36:05 INFO TalentoTech: Paso 2: GET para verificar recurso en: https://jsonplaceholder.typicode.com/posts/1
+2025-12-12 20:36:05 INFO TalentoTech: Encadenamiento completado: POST y GET validados exitosamente.
+2025-12-12 20:37:04 INFO TalentoTech: Iniciando el proceso de Checkout.
+2025-12-12 20:37:04 INFO TalentoTech: Llenando formulario de datos personales.
+2025-12-12 20:37:04 INFO TalentoTech: Finalizando la compra.
+2025-12-12 20:37:20 INFO TalentoTech: Completando con los datos de usuario
+2025-12-12 20:37:22 INFO TalentoTech: verficando redireccionamiento dentro de la pagina
+2025-12-12 20:37:22 INFO TalentoTech: test de login completado
+2025-12-12 20:37:27 INFO TalentoTech: Completando con los datos de usuario
+2025-12-12 20:37:28 INFO TalentoTech: Test de login fallido completado con exito
+2025-12-12 20:42:43 INFO TalentoTech: Relizando la solitud GET a https://jsonplaceholder.typicode.com/posts 
+2025-12-12 20:42:43 INFO TalentoTech: Status code: 200
+2025-12-12 20:42:43 INFO TalentoTech: Validando el id dentro del usuario
+2025-12-12 20:42:45 INFO TalentoTech: Paso 1: POST para crear recurso en: https://jsonplaceholder.typicode.com/posts
+2025-12-12 20:43:00 INFO TalentoTech: Recurso creado exitosamente. ID a verificar: 101
+2025-12-12 20:43:00 INFO TalentoTech: Paso 2: GET para verificar recurso en: https://jsonplaceholder.typicode.com/posts/1
+2025-12-12 20:43:01 INFO TalentoTech: Encadenamiento completado: POST y GET validados exitosamente.
+2025-12-12 20:43:59 INFO TalentoTech: Iniciando el proceso de Checkout.
+2025-12-12 20:43:59 INFO TalentoTech: Llenando formulario de datos personales.
+2025-12-12 20:43:59 INFO TalentoTech: Finalizando la compra.
+2025-12-12 20:44:15 INFO TalentoTech: Completando con los datos de usuario
+2025-12-12 20:44:17 INFO TalentoTech: verficando redireccionamiento dentro de la pagina
+2025-12-12 20:44:17 INFO TalentoTech: test de login completado
+2025-12-12 20:44:22 INFO TalentoTech: Completando con los datos de usuario
+2025-12-12 20:44:23 INFO TalentoTech: Test de login fallido completado con exito
+2025-12-12 20:46:20 INFO TalentoTech: Relizando la solitud GET a https://jsonplaceholder.typicode.com/posts 
+2025-12-12 20:46:22 INFO TalentoTech: Status code: 200
+2025-12-12 20:46:22 INFO TalentoTech: Validando el id dentro del usuario
+2025-12-12 20:46:43 INFO TalentoTech: Paso 1: POST para crear recurso en: https://jsonplaceholder.typicode.com/posts
+2025-12-12 20:46:47 INFO TalentoTech: Recurso creado exitosamente. ID a verificar: 101
+2025-12-12 20:46:47 INFO TalentoTech: Paso 2: GET para verificar recurso en: https://jsonplaceholder.typicode.com/posts/1
+2025-12-12 20:46:47 INFO TalentoTech: Encadenamiento completado: POST y GET validados exitosamente.
+2025-12-12 20:47:44 INFO TalentoTech: Iniciando el proceso de Checkout.
+2025-12-12 20:47:44 INFO TalentoTech: Llenando formulario de datos personales.
+2025-12-12 20:47:44 INFO TalentoTech: Finalizando la compra.
+2025-12-12 20:48:01 INFO TalentoTech: Completando con los datos de usuario
+2025-12-12 20:48:02 INFO TalentoTech: verficando redireccionamiento dentro de la pagina
+2025-12-12 20:48:02 INFO TalentoTech: test de login completado
+2025-12-12 20:48:08 INFO TalentoTech: Completando con los datos de usuario
+2025-12-12 20:48:10 INFO TalentoTech: Test de login fallido completado con exito
+2025-12-12 21:17:21 INFO TalentoTech: Relizando la solitud GET a https://jsonplaceholder.typicode.com/posts 
+2025-12-12 21:17:21 INFO TalentoTech: Status code: 200
+2025-12-12 21:17:21 INFO TalentoTech: Validando el id dentro del usuario
+2025-12-12 21:17:22 INFO TalentoTech: Paso 1: POST para crear recurso en: https://jsonplaceholder.typicode.com/posts
+2025-12-12 21:17:22 INFO TalentoTech: Recurso creado exitosamente. ID a verificar: 101
+2025-12-12 21:17:22 INFO TalentoTech: Paso 2: GET para verificar recurso en: https://jsonplaceholder.typicode.com/posts/1
+2025-12-12 21:17:24 INFO TalentoTech: Encadenamiento completado: POST y GET validados exitosamente.
+2025-12-12 21:18:19 INFO TalentoTech: Iniciando el proceso de Checkout.
+2025-12-12 21:18:19 INFO TalentoTech: Llenando formulario de datos personales.
+2025-12-12 21:18:19 INFO TalentoTech: Finalizando la compra.
+2025-12-12 21:18:25 INFO TalentoTech: Completando con los datos de usuario
+2025-12-12 21:18:26 INFO TalentoTech: verficando redireccionamiento dentro de la pagina
+2025-12-12 21:18:26 INFO TalentoTech: test de login completado
+2025-12-12 21:18:32 INFO TalentoTech: Completando con los datos de usuario
+2025-12-12 21:18:33 INFO TalentoTech: Test de login fallido completado con exito
+2025-12-12 21:25:39 INFO TalentoTech: Relizando la solitud GET a https://jsonplaceholder.typicode.com/posts 
+2025-12-12 21:25:40 INFO TalentoTech: Status code: 200
+2025-12-12 21:25:40 INFO TalentoTech: Validando el id dentro del usuario
+2025-12-12 21:25:41 INFO TalentoTech: Paso 1: POST para crear recurso en: https://jsonplaceholder.typicode.com/posts
+2025-12-12 21:25:42 INFO TalentoTech: Recurso creado exitosamente. ID a verificar: 101
+2025-12-12 21:25:42 INFO TalentoTech: Paso 2: GET para verificar recurso en: https://jsonplaceholder.typicode.com/posts/1
+2025-12-12 21:25:49 INFO TalentoTech: Encadenamiento completado: POST y GET validados exitosamente.
+2025-12-12 21:26:45 INFO TalentoTech: Iniciando el proceso de Checkout.
+2025-12-12 21:26:45 INFO TalentoTech: Llenando formulario de datos personales.
+2025-12-12 21:26:45 INFO TalentoTech: Finalizando la compra.
+2025-12-12 21:26:50 INFO TalentoTech: Completando con los datos de usuario
+2025-12-12 21:26:52 INFO TalentoTech: verficando redireccionamiento dentro de la pagina
+2025-12-12 21:26:52 INFO TalentoTech: test de login completado
+2025-12-12 21:26:57 INFO TalentoTech: Completando con los datos de usuario
+2025-12-12 21:26:58 INFO TalentoTech: Test de login fallido completado con exito
+2025-12-12 21:30:38 INFO TalentoTech: Relizando la solitud GET a https://jsonplaceholder.typicode.com/posts 
+2025-12-12 21:30:41 INFO TalentoTech: Status code: 200
+2025-12-12 21:30:41 INFO TalentoTech: Validando el id dentro del usuario
+2025-12-12 21:30:42 INFO TalentoTech: Paso 1: POST para crear recurso en: https://jsonplaceholder.typicode.com/posts
+2025-12-12 21:30:43 INFO TalentoTech: Recurso creado exitosamente. ID a verificar: 101
+2025-12-12 21:30:43 INFO TalentoTech: Paso 2: GET para verificar recurso en: https://jsonplaceholder.typicode.com/posts/1
+2025-12-12 21:30:46 INFO TalentoTech: Encadenamiento completado: POST y GET validados exitosamente.
+2025-12-12 21:31:41 INFO TalentoTech: Iniciando el proceso de Checkout.
+2025-12-12 21:31:41 INFO TalentoTech: Llenando formulario de datos personales.
+2025-12-12 21:31:41 INFO TalentoTech: Finalizando la compra.
+2025-12-12 21:31:46 INFO TalentoTech: Completando con los datos de usuario
+2025-12-12 21:31:48 INFO TalentoTech: verficando redireccionamiento dentro de la pagina
+2025-12-12 21:31:48 INFO TalentoTech: test de login completado
+2025-12-12 21:31:53 INFO TalentoTech: Completando con los datos de usuario
+2025-12-12 21:31:54 INFO TalentoTech: Test de login fallido completado con exito
